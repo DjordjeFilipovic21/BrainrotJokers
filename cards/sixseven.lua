@@ -7,7 +7,7 @@ SMODS.Joker {
     perishable_compat = true,
     rarity = 1,
     atlas = "BrainrotJokers",
-    pos = { x = 0, y = 0 },
+    pos = { x = 1, y = 0 },
     cost = 4,
     config = { extra = { odds = 7, mult = 67 } },
     loc_vars = function(self, info_queue, card)
