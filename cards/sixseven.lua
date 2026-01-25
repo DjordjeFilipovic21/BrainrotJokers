@@ -5,7 +5,7 @@ SMODS.Joker {
     blueprint_compat = true,
     eternal_compat = true,
     perishable_compat = true,
-    rarity = 1,
+    rarity = 2,
     atlas = "BrainrotJokers",
     pos = { x = 1, y = 0 },
     cost = 4,

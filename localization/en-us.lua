@@ -12,20 +12,22 @@ return {
             j_brainrot_epsteinfiles = {
                 name = "Epstein Files",
                 text = {
-                    "{C:attention}All{} cards are hidden",
-                    "and give {X:mult,C:white}X2{} when scored",
+                    "All owned {C:attention}Joker{}, {C:attention}Consumable{}",
+                    "and {C:attention}playing{} cards are hidden",
+                    "Each scoring card gives {X:mult,C:white}X2{} Mult"
                 },
             },
             j_brainrot_twintowers = {
-                name = "Twin Towers",
+                name = "Twin Tower's Roulette",
                 text = {
-                    "{C:green}#1# in #2#{} chance to destroy {C:attention}all{} scoring cards",
+                    "{C:green}#1# in #2#{} chance to destroy",
+                    "{C:attention}all{} scoring cards",
                 },
             },
             j_brainrot_lockedinalien = {
                 name = "Locked In Alien",
                 text = {
-                    "☌⟟⎐⟒⌇ {C:mult}⏃⋏{}⍀⏃⋏{C:mult}+⋏{}⎅⍜⋔ ⋔⎍⌰⏁, {C:chips}+{⎍} ⋔⎍⌰, {X:mult,C:white}X⏁{}⏁ ⏃⋏⎅ ☊⊑⟟⌿⌇",
+                    "{C:mult}+?{} | {C:chips}+?{} | {X:mult,C:white}X?{}",
                 },
             },
             j_brainrot_johnpork = {
@@ -37,10 +39,12 @@ return {
                 },
             },
             j_brainrot_jewprivelege = {
-                name = "Jew Privelege",
+                name = "Jewish Tarrifs",
                 text = {
-                    "Earn {C:money}$1{} for every {C:money}$2{} earned",
-                    " All sell values are equal to {C:money}$0{}",
+                    "Earn {C:attention}25%{} of current money",
+                    "at end of round",
+                    "Sell value decreases by {C:red}#1#{} per round",
+                    "{S:small}Tax increases by {C:money}$1{} per round{}"
                 },
             },
 

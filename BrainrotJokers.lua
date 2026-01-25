@@ -18,10 +18,11 @@ SMODS.Atlas {
 }
 
 SMODS.current_mod.optional_features = function()
-  return {
-    post_trigger = true
-  }
+    return {
+        post_trigger = true
+    }
 end
+
 
 local subdir = 'cards'
 local cards = NFS.getDirectoryItems(SMODS.current_mod.path .. subdir)
